@@ -13,10 +13,10 @@ const About = () => {
   ];
 
   const milestones = [
-    { year: "2019", title: "Founded", desc: "Started with a vision to transform digital growth" },
-    { year: "2021", title: "50+ Clients", desc: "Reached our first major client milestone" },
-    { year: "2023", title: "Global Reach", desc: "Expanded services to clients across 15+ countries" },
-    { year: "2025", title: "150+ Projects", desc: "Continuing to scale with innovative solutions" },
+    { year: "2024", title: "Founded", desc: "Started with a vision to transform digital growth" },
+    { year: "2025", title: "15+ Clients", desc: "Hit our first big client milestone successfully" },
+    { year: "2026", title: "Scaling Up", desc: "Expanding operations, building stronger brand " },
+  
   ];
 
   const team = [
@@ -185,8 +185,7 @@ const About = () => {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-5 relative">
-            <div className="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-gradient-to-r from-primary-200 via-blue-400 to-primary-200" />
+          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-5 relative justify-center">
 
             {milestones.map((m, i) => (
               <div key={i} className="relative group">

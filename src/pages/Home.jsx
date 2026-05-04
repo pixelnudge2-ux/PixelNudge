@@ -7,9 +7,9 @@ const services = [
   "SEO",
   "Digital Marketing",
   "Web Development",
-  "Custom Software Development",
-  "Social Media Optimization",
+  "Social Media Management",
   "Conversion Rate Optimization",
+  "Social Media Optimization",
 ];
 
 const Home = () => {

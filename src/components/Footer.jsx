@@ -139,10 +139,8 @@ const Footer = () => {
               <span className="break-all">pixel.nudge2@gmail.com</span>
             </li>
             <li className="flex items-start gap-3 hover:text-white transition-colors duration-300">
-              <span className="flex-shrink-0 inline-flex items-center justify-center h-7 w-7 rounded-lg bg-white/5 border border-white/10">
-                📞
-              </span>
-              <span>+91 98765 43210</span>
+              
+              
             </li>
             <li className="flex items-start gap-3 hover:text-white transition-colors duration-300">
               <span className="flex-shrink-0 inline-flex items-center justify-center h-7 w-7 rounded-lg bg-white/5 border border-white/10">
@@ -157,9 +155,14 @@ const Footer = () => {
             <span className="cursor-pointer inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-primary-500 hover:to-indigo-500 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300">
               🌐
             </span>
-            <span className="cursor-pointer inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-pink-500 hover:to-rose-500 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300">
-              📷
-            </span>
+            <a
+  href="https://www.instagram.com/pixel.nudge?igsh=MWNvcGJlYXFoM3hwbA%3D%3D"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-pink-500 hover:to-rose-500 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300"
+>
+  📷
+</a>
             <span className="cursor-pointer inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-sky-600 hover:to-blue-700 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300">
               💼
             </span>

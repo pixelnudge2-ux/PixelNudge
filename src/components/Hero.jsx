@@ -28,9 +28,9 @@ const Home = () => {
   ];
 
   const testimonials = [
-    { name: "Raj Sekhar", role: "FreeLancer", text: "Pixel Nudge transformed our online presence. Our traffic increased by 300% in just 3 months!", rating: 5 },
+    { name: "Raj Sekhar", role: "FreeLancer", text: "Pixel Nudge boosted our traffic threefold within just three months.", rating: 5 },
     { name: "Manjunath Gowda", role: "Employee", text: "The team delivered beyond expectations. Professional, creative, and results-oriented.", rating: 5 },
-    { name: "Meghana Nair", role: "Manager, Unified Mentor", text: "Best investment we made. Their SEO strategy put us on page 1 for all our target keywords.", rating: 5 },
+    { name: "Meghana Nair", role: "Manager, Unified Mentor", text: "Their SEO expertise drove top rankings across all our target keywords.", rating: 5 },
   ];
 
   return (
@@ -45,7 +45,7 @@ const Home = () => {
           <div>
             <div className="inline-flex items-center gap-2 bg-primary-50 text-primary-500 text-sm font-medium px-4 py-1.5 rounded-full mb-4 border border-primary-100">
               <span className="w-2 h-2 bg-primary-500 rounded-full animate-pulse" />
-              #1 Digital Growth Partner
+              Digital Growth Partner
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-[1.1] tracking-tight">
@@ -75,16 +75,7 @@ const Home = () => {
               </button>
             </div>
 
-            <div className="mt-6 flex items-center gap-4 text-sm text-gray-500">
-              <div className="flex items-center gap-1.5">
-                <span className="text-yellow-400 text-base">★★★★★</span>
-                <span className="font-medium">4.8 Rating</span>
-              </div>
-              <div className="w-px h-4 bg-gray-300" />
-              <span>We build scalable digital solutions</span>
-              <div className="w-px h-4 bg-gray-300" />
-              <span>Since 2026</span>
-            </div>
+          
           </div>
 
           <div className="relative group">

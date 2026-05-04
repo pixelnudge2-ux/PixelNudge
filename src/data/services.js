@@ -43,22 +43,7 @@ const services = [
     featured: true,
     category: "Marketing",
   },
-  {
-    title: "Custom Software Development",
-    slug: "custom-software",
-    tagline: "Built For Your Business",
-    icon: "💻",
-    desc: "Tailored software solutions designed around your unique workflows — from scalable web apps to enterprise-grade automation systems.",
-    image: webdev,
-    points: [
-      "Scalable web & mobile apps",
-      "Business automation tools",
-      "Enterprise-grade systems",
-      "API integrations",
-    ],
-    featured: true,
-    category: "Development",
-  },
+  
   {
     title: "Conversion Rate Optimization (CRO)",
     slug: "cro",
@@ -91,22 +76,7 @@ const services = [
     featured: true,
     category: "Paid Ads",
   },
-  {
-    title: "PPC Advertising",
-    slug: "ppc",
-    tagline: "Instant Traffic, Real Results",
-    icon: "🎯",
-    desc: "Drive qualified traffic and instant leads with expertly managed pay-per-click campaigns across Google, Bing, and more.",
-    image: ppcadvertising,
-    points: [
-      "Google & Bing Ads",
-      "Smart keyword bidding",
-      "Conversion tracking",
-      "Ad copy optimization",
-    ],
-    featured: false,
-    category: "Paid Ads",
-  },
+  
   {
     title: "Social Media Optimization",
     slug: "smo",
