@@ -8,7 +8,7 @@ const Home = () => {
     { name: "SEO Optimization", icon: "🔍", desc: "Boost your search rankings and drive organic traffic with proven strategies" },
     { name: "Web Development", icon: "💻", desc: "Modern, fast, and responsive websites built with cutting-edge technology" },
     { name: "Digital Marketing", icon: "📈", desc: "Data-driven campaigns across multiple channels that convert visitors into customers" },
-    { name: "Custom Software", icon: "⚙️", desc: "Tailored software solutions designed specifically for your unique business needs" },
+    { name: "Analytics & Reporting", icon: "⚙️", desc: "Drive growth with data-driven campaigns optimized for leads, conversions, and ROI." },
     { name: "Social Media Marketing", icon: "📱", desc: "Strategic content and engagement to grow your audience across all platforms" },
     { name: "Performance Tracking", icon: "📊", desc: "Real-time analytics, reporting dashboards, and actionable growth insights" },
   ];

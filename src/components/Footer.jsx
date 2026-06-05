@@ -1,4 +1,7 @@
 import { Link } from "react-router-dom";
+import { FaInstagram } from "react-icons/fa";
+import { FaFacebookF } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 
 const Footer = () => {
   return (
@@ -152,20 +155,30 @@ const Footer = () => {
 
           {/* SOCIAL */}
           <div className="flex gap-3 mt-6">
-            <span className="cursor-pointer inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-primary-500 hover:to-indigo-500 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300">
-              🌐
-            </span>
+            <a
+  href="https://x.com/yourusername"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <FaXTwitter size={20} />
+</a>
+            
             <a
   href="https://www.instagram.com/pixel.nudge?igsh=MWNvcGJlYXFoM3hwbA%3D%3D"
   target="_blank"
   rel="noopener noreferrer"
-  className="inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-pink-500 hover:to-rose-500 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300"
+  
 >
-  📷
+  <FaInstagram size={24} />
 </a>
-            <span className="cursor-pointer inline-flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 hover:bg-gradient-to-br hover:from-sky-600 hover:to-blue-700 hover:border-transparent hover:text-white hover:-translate-y-0.5 transition-all duration-300">
-              💼
-            </span>
+
+            <a
+  href="https://facebook.com/yourpage"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <FaFacebookF size={20} />
+</a>
           </div>
         </div>
 
